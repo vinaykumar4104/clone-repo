@@ -1,2 +1,3 @@
 line 4
 line 5 from 
+line 6 from local 
